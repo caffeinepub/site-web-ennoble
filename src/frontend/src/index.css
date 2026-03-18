@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Ivory/warm white base */
+    --background: 44 60% 97%;
+    --foreground: 0 0% 17%;
+
+    --card: 40 50% 96%;
+    --card-foreground: 0 0% 17%;
+
+    --popover: 40 50% 98%;
+    --popover-foreground: 0 0% 17%;
+
+    /* Gold primary */
+    --primary: 42 55% 55%;
+    --primary-foreground: 0 0% 10%;
+
+    /* Beige secondary */
+    --secondary: 36 35% 85%;
+    --secondary-foreground: 0 0% 20%;
+
+    --muted: 36 25% 92%;
+    --muted-foreground: 0 0% 45%;
+
+    --accent: 42 55% 55%;
+    --accent-foreground: 0 0% 10%;
+
+    --destructive: 0 70% 50%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 36 30% 85%;
+    --input: 36 30% 85%;
+    --ring: 42 55% 55%;
+
+    --radius: 0.5rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-ivory text-charcoal font-sans;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-serif;
+  }
+}
+
+@layer utilities {
+  .section-padding {
+    @apply px-4 py-16 md:py-24;
+  }
+
+  .gold-divider {
+    @apply w-16 h-1 bg-gold mx-auto my-4 rounded-full;
+  }
+
+  .gold-divider-left {
+    @apply w-16 h-1 bg-gold my-4 rounded-full;
+  }
+
+  .btn-gold {
+    @apply bg-gold text-charcoal font-semibold px-6 py-3 rounded-full hover:bg-gold-light transition-all duration-200 shadow-gold;
+  }
+
+  .btn-outline-gold {
+    @apply border-2 border-gold text-gold font-semibold px-6 py-3 rounded-full hover:bg-gold hover:text-charcoal transition-all duration-200;
+  }
+}
+
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #faf7f0;
+}
+::-webkit-scrollbar-thumb {
+  background: #c9a84c;
+  border-radius: 3px;
+}
